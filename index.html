@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ro">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#0b1020">
-    <title>Tabelul periodic al elementelor</title>
+    <title>Periodic Table of the Elements</title>
     <style>
         :root {
             color-scheme: dark;
@@ -114,25 +114,25 @@
     <main>
         <header>
             <div>
-                <div class="eyebrow">Știința materiei</div>
-                <h1>Tabelul periodic</h1>
-                <p class="subtitle">118 elemente, aranjate după numărul atomic.</p>
+                <div class="eyebrow">The science of matter</div>
+                <h1>Periodic Table</h1>
+                <p class="subtitle">118 elements, arranged by atomic number.</p>
             </div>
             <div class="controls">
-                <input id="search" type="search" placeholder="Caută elementul…" aria-label="Caută după nume, simbol sau număr atomic">
-                <select id="category" aria-label="Filtrează după categorie">
-                    <option value="all">Toate categoriile</option>
+                <input id="search" type="search" placeholder="Search elements…" aria-label="Search by name, symbol, or atomic number">
+                <select id="category" aria-label="Filter by category">
+                    <option value="all">All categories</option>
                 </select>
             </div>
         </header>
-        <section class="table-scroll" aria-label="Tabelul periodic al elementelor">
+        <section class="table-scroll" aria-label="Periodic table of the elements">
             <div id="periodic-table" class="periodic-table"></div>
         </section>
         <section class="below">
-            <div id="legend" class="legend" aria-label="Legendă categorii"></div>
+            <div id="legend" class="legend" aria-label="Category legend"></div>
             <aside id="details" class="details" aria-live="polite">
-                <h2 class="details-title">Explorează elementele</h2>
-                <p class="details-copy">Selectează un element pentru a vedea numele, simbolul și numărul atomic.</p>
+                <h2 class="details-title">Explore the elements</h2>
+                <p class="details-copy">Select an element to see its name, symbol, and atomic number.</p>
             </aside>
         </section>
     </main>
